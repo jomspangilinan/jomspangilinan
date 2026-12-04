@@ -40,15 +40,15 @@ I build serverless systems on AWS, and lately AI voice agents on Amazon Connect 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/pawldering.jpg" alt="Pawldering Gym cat climbing wall with a cat in the top bed">
-      <h4>Pawldering Gym</h4>
+      <a href="https://pawldering.mojos.dev"><img src="assets/pawldering.jpg" alt="Pawldering Gym cat climbing wall with a cat in the top bed"></a>
+      <h4><a href="https://pawldering.mojos.dev">Pawldering Gym</a></h4>
       Our startup, Chalk'n Cuddles. Cat climbing walls you design in the browser: birch pegboards, holds that peg in anywhere, and a bed at the top.
       <br><br>
       <img src="https://img.shields.io/badge/three.js-000?style=flat-square&logo=threedotjs&logoColor=white" alt="three.js">
       <img src="https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white" alt="Blender">
       <img src="https://img.shields.io/badge/S3_and_CloudFront-232F3E?style=flat-square" alt="S3 and CloudFront">
       <br>
-      <sub>Launching soon at pawldering.mojos.dev</sub>
+      <sub><a href="https://pawldering.mojos.dev">pawldering.mojos.dev</a></sub>
     </td>
     <td width="50%" valign="top">
       <h4>Also built</h4>
