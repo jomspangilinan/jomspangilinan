@@ -38,9 +38,32 @@ I build serverless systems on AWS, and lately AI voice agents on Amazon Connect 
       <sub>WebMCP Challenge, 2026 &nbsp;<a href="https://overhead-ecru.vercel.app">Live demo</a> &nbsp;<a href="https://devpost.com/software/overhead">Devpost</a></sub>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/pawldering.jpg" alt="Pawldering Gym cat climbing wall with a cat in the top bed">
+      <h4>Pawldering Gym</h4>
+      Our startup, Chalk'n Cuddles. Cat climbing walls you design in the browser: birch pegboards, holds that peg in anywhere, and a bed at the top.
+      <br><br>
+      <img src="https://img.shields.io/badge/three.js-000?style=flat-square&logo=threedotjs&logoColor=white" alt="three.js">
+      <img src="https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white" alt="Blender">
+      <img src="https://img.shields.io/badge/S3_and_CloudFront-232F3E?style=flat-square" alt="S3 and CloudFront">
+      <br>
+      <sub>Launching soon at pawldering.mojos.dev</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4>Also built</h4>
+      <a href="https://github.com/jomspangilinan/blackbird"><b>Blackbird</b></a><br>
+      A desktop co-pilot for screen-sharing calls on the Gemini Live API.
+      <br><br>
+      <a href="https://github.com/jomspangilinan/aura-app"><b>Aura</b></a><br>
+      Ten Gemini agents plan, critique and revise ads from one product photo.
+      <br><br>
+      <a href="https://github.com/jomspangilinan/Conversly"><b>Conversly</b></a><br>
+      Ask a video course questions out loud, mid-lesson.
+    </td>
+  </tr>
 </table>
 
-Also: [Blackbird](https://github.com/jomspangilinan/blackbird), a Gemini Live co-pilot for screen-share calls, [Aura](https://github.com/jomspangilinan/aura-app) and [Conversly](https://github.com/jomspangilinan/Conversly).
 
 ### Stack
 
@@ -48,6 +71,9 @@ Also: [Blackbird](https://github.com/jomspangilinan/blackbird), a Gemini Live co
 
 ### Certified
 
-<p><a href="https://www.credly.com/badges/36cd0efc-5a4d-4e7f-91c5-2aecf830479d"><img src="assets/aws-devops-pro.png" width="88" alt="AWS Certified DevOps Engineer, Professional"></a> <a href="https://www.credly.com/badges/a6936d23-cc99-49a4-8d4b-d69e7ad37ad7"><img src="assets/aws-dev.png" width="88" alt="AWS Certified Developer, Associate"></a> <a href="https://www.credly.com/badges/6d9d6d34-49f3-4d72-b4de-a250c94b7f0d"><img src="assets/connect-dev.png" width="88" alt="AWS Knowledge: Amazon Connect Developer"></a></p>
+<p><a href="https://www.credly.com/badges/36cd0efc-5a4d-4e7f-91c5-2aecf830479d"><img src="assets/aws-devops-pro.png" width="88" alt="AWS Certified DevOps Engineer, Professional"></a> <a href="https://www.credly.com/badges/a6936d23-cc99-49a4-8d4b-d69e7ad37ad7"><img src="assets/aws-dev.png" width="88" alt="AWS Certified Developer, Associate"></a></p>
+
+<sub>Amazon Connect training</sub><br>
+<p><a href="https://www.credly.com/badges/756b33a3-0da5-4d12-a415-bc5617a1a6d1"><img src="assets/connect-ai.png" width="64" alt="Amazon Connect AI Fundamentals"></a> <a href="https://www.credly.com/badges/a48b507c-cfbd-4b4c-84fd-cfb5cd364697"><img src="assets/connect-fundamentals.png" width="64" alt="Amazon Connect Fundamentals"></a> <a href="https://www.credly.com/badges/6d9d6d34-49f3-4d72-b4de-a250c94b7f0d"><img src="assets/connect-dev.png" width="64" alt="Amazon Connect Developer"></a> <a href="https://www.credly.com/badges/99cbcb60-0276-4077-a748-ebfcb07746b7"><img src="assets/connect-comms.png" width="64" alt="Amazon Connect Communications Specialist"></a> <a href="https://www.credly.com/badges/8143e00d-a2b0-4c84-8dc8-a635229f5e33"><img src="assets/connect-outbound.png" width="64" alt="Amazon Connect Outbound Communications"></a> <a href="https://www.credly.com/badges/7d5403c7-1dc2-49df-bf21-2c1adfbae986"><img src="assets/connect-reporting.png" width="64" alt="Amazon Connect Reporting and Analytics"></a></p>
 
 <sub>Off the keyboard: bouldering, and a 3D printer that is always mid-calibration.</sub>
